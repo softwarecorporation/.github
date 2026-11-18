@@ -21,7 +21,7 @@ Projects built on Crepuscularity:
 * [Aurorality](https://github.com/softwarecorporation/aurorality) — native Apple platform tooling and SwiftUI generation
 * [rs_vimium](https://github.com/undivisible/rs_vimium) — Vimium reimagined in Rust
 * [Anywhere](https://github.com/undivisible/anywhere) — interactive AI-generated interfaces and artifacts
-* [Drift](https://github.com/tschk/drift) — the macOS screensaver as your wallpaper
+* [Drift](https://github.com/undivisible/drift-wallpaper) — the macOS screensaver as your wallpaper
 * Mono — distributed application platform *(coming soon)*
 
 ---
