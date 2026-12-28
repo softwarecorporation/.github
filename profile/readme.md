@@ -58,7 +58,6 @@ A capability-aware compiler pipeline (with support for multiple frontends) and o
 Projects:
 
 * [Space](https://space.tsc.hk) — post-POSIX operating system where components, capabilities, and execution graphs replace processes and syscalls
-* [Subspace](https://github.com/softwarecorporation/subspace) — statically composed capability-safe embedded operating system
 
 ---
 
